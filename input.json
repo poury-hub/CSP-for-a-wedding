@@ -1,0 +1,20 @@
+{
+  "tables": [1, 2, 3],
+  "guests": [
+    {"name": "g", "family": ["g", "h", "i"], "confilict": "j"},
+    {"name": "h", "family": ["g", "h", "i"]},
+    {"name": "i", "family": ["g", "h", "i"]},
+    {"name": "j", "family": ["j", "k"], "confilict": "g"},
+    {"name": "k", "family": ["j", "k"]},
+    {"name": "l", "confilict": "m"},
+    {"name": "m", "confilict": "l"},
+    {"name": "n"},
+    {"name": "a", "family": ["a", "b", "c", "d"], "elderly": true},
+    {"name": "b", "family": ["a", "b", "c", "d"]},
+    {"name": "c", "family": ["a", "b", "c", "d"]},
+    {"name": "d", "family": ["a", "b", "c", "d"]},
+    {"name": "e", "confilict": "f", "elderly": true},
+    {"name": "f", "confilict": "e"},
+    {"name": "o"}
+  ]
+}
