@@ -7,19 +7,29 @@ import json
 with open("input.json", encoding="utf-8") as f:
     data = json.load(f)
 
-guests = [guest(**item) for item in data["guests"]]
-domains = {g.name: list(data["tables"]) for g in guests}
-csp = cSP(guests, domains, G_checker)
+def run(use_mrv, use_lcv):
+    # هر بار مهمان‌ها از نو ساخته می‌شوند
+    guests = []
+    domains = {}
+    for item in data["guests"]:
+        g = guest(**item)
+        guests.append(g)
+        domains[g.name] = list(data["tables"])
 
-start = time.perf_counter()
-result = backt(csp)
-elapsed = time.perf_counter() - start
+    csp = cSP(guests, domains, G_checker)
 
-if result is None:
-    print("No valid seating exists")
-else:
-    for t in [1, 2, 3]:
-        print("Table", t, [name for name, table in result.items() if table == t])
+    # شمارنده‌ها را صفر کن
+    Data['assigned'] = 0
+    Data['backtracking'] = 0
 
-print(Data)
-print(f"{elapsed:.4f} s")
+    start = time.perf_counter()
+    result = backt(csp, locations=None, active_mrv=use_mrv, active_lcv=use_lcv)
+    runtime = time.perf_counter() - start
+
+    print("MRV:", use_mrv, "LCV:", use_lcv)
+    print("solved:",  Data, runtime)
+
+
+run(False, False)
+run(True, False)
+run(True, True)

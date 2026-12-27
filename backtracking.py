@@ -1,19 +1,12 @@
 from csp_solver import guest
 from csp_solver import cSP
+from heuristics import legal_tables, select_guest, order_tables
 
 
-def legal_tables(csp, g):
-    outp = []
-    for t in csp.domains[g.name]:
-        g.table = t                
-        if csp.constraints(g, csp.variables):
-            outp.append(t)
-        g.table = None
-    return outp
 
 Data = {'assigned': 0 , 'backtracking': 0}
 
-def backt(csp,locations = None):
+def backt(csp,locations = None, active_lcv=False , active_mrv=False):
     if locations is None:
         locations = {}
 
@@ -22,9 +15,18 @@ def backt(csp,locations = None):
         return locations
 
     unassigned = [g for g in csp.variables if g.name not in locations]
-    first = unassigned[0]   #we have no thinking
 
-    for table in legal_tables(csp, first):
+    if active_mrv:
+        first = select_guest(csp, unassigned)
+    else:
+        first = unassigned[0]   #we have no thinking
+
+    if active_lcv:
+        tables = order_tables(csp, first, unassigned)
+    else:
+        tables = legal_tables(csp, first)   #we go to the tables that we can without thinking
+
+    for table in tables:
         locations[first.name] = table
         first.table = table
         Data['assigned'] += 1
