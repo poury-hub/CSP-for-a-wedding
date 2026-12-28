@@ -30,7 +30,7 @@ def backt(csp,locations = None, active_lcv=False , active_mrv=False):
         locations[first.name] = table
         first.table = table
         Data['assigned'] += 1
-        result = backt(csp, locations)
+        result = backt(csp, locations, active_mrv=active_mrv, active_lcv=active_lcv)
         if result is not None:
             return result
         del locations[first.name]
