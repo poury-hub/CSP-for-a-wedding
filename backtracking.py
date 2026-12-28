@@ -4,7 +4,7 @@ from heuristics import legal_tables, select_guest, order_tables
 
 
 
-Data = {'assigned': 0 , 'backtracking': 0}
+Data = {'assigned': 0, 'backtracking': 0, 'removed': 0}
 
 def backt(csp, locations=None, active_lcv=False, active_mrv=False, prediction_func=None):
     if locations is None:
