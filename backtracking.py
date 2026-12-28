@@ -34,27 +34,22 @@ def backt(csp, locations=None, active_lcv=False, active_mrv=False, prediction_fu
         Data['assigned'] += 1
 
 
-        saved = {}
+        saved = {}                       #pointer problems happend here
         for name in csp.domains:
             saved[name] = list(csp.domains[name])
 
 
-        ok = True
+        problem = False
         if prediction_func is not None:
-            ok, removed = prediction_func(csp, first, remaining)
+            problem, removed = prediction_func(csp, first, unassigned)
             Data['removed'] += removed
 
-        if ok:
+        if not problem:                         #problem = False
             result = backt(csp, locations, active_lcv, active_mrv, prediction_func)
             if result is not None:
                 return result
 
-        else:
-            result = backt(csp, locations, active_mrv=active_mrv, active_lcv=active_lcv)
-        if result is not None:
-            return result
-
-
+        csp.domains = saved
         del locations[first.name]
         first.table = None
 

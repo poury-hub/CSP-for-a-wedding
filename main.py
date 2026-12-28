@@ -35,3 +35,6 @@ def run(use_mrv, use_lcv, use_forward_check):
 run(False, False ,False)
 run(True, False, False)
 run(True, True, False)
+run(True, True, True)
+run(False, True, False)
+run(False,False , True)
