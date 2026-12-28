@@ -2,7 +2,7 @@ import time
 from csp_solver import guest, cSP
 from constraints import G_checker
 from backtracking import backt, Data
-from inference import forward_check
+from inference import forward_check , ac3
 
 import json
 
