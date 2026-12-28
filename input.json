@@ -1,5 +1,5 @@
-{
-    [   
+[
+    {
 
         "tables": [1, 2, 3],
         "guests": [
@@ -19,7 +19,10 @@
             {"name": "f", "confilict": "e"},
             {"name": "o"}
         ]
-        ,
+    }
+    ,
+    {
+        
         
         "tables": [1, 2, 3],
         "guests": [
@@ -39,7 +42,10 @@
             {"name": "c", "family": ["a", "b", "c"]},
             {"name": "d", "elderly": true, "confilict": "o"}
         ]
-        ,
+    }
+    ,
+    {
+        
         
         "tables": [1, 2, 3],
         "guests": [
@@ -59,6 +65,6 @@
             {"name": "d", "family": ["a", "b", "c", "d", "e"]},
             {"name": "e", "family": ["a", "b", "c", "d", "e"]}
         ]
-        
-    ]
-}
+    }
+    
+]

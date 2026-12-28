@@ -1,7 +1,19 @@
-MRV,LCV,Forward Check,AC3,Assigned,Backtracking,Removed,Runtime
-False,False,False,False,147,132,0,0.0010355000013078097
-True,False,False,False,15,0,0,0.0008631000018795021
-True,True,False,False,15,0,0,0.0013649000029545277
-False,False,True,False,61,34,50,0.0014819000025454443
-True,True,True,False,15,0,24,0.001612099997146288
-True,True,False,True,15,0,24,0.013363400001253467
+Problem,MRV,LCV,Forward Check,AC3,Assigned,Backtracking,Removed,Runtime,Result,Table 1,Table 2,Table 3
+1,False,False,False,False,147,132,0,0.002738099999987753,Solved,a b c d e,g h i l n,j k m f o
+1,True,False,False,False,15,0,0,0.00236629999926663,Solved,a b c d e,g h i l f,j k m n o
+1,True,True,False,False,15,0,0,0.002430399999866495,Solved,a b c d e,g h i l n,j k m f o
+1,False,False,True,False,61,34,50,0.003710000000864966,Solved,a b c d e,g h i l n,j k m f o
+1,True,True,True,False,15,0,24,0.0036350999980641063,Solved,a b c d e,g h i l n,j k m f o
+1,True,True,False,True,15,0,24,0.01757749999887892,Solved,a b c d e,g h i l n,j k m f o
+2,False,False,False,False,210,195,0,0.004290700002457015,Solved,e a b c d,f g h i j,k l m n o
+2,True,False,False,False,15,0,0,0.0011794000020017847,Solved,e a b c d,f g h i o,k l j m n
+2,True,True,False,False,15,0,0,0.0019523999981174711,Solved,e a b c d,f g h i o,k l j m n
+2,False,False,True,False,46,19,60,0.003292699999292381,Solved,e a b c d,f g h i j,k l m n o
+2,True,True,True,False,15,0,25,0.004479600000195205,Solved,e a b c d,f g h i o,k l j m n
+2,True,True,False,True,15,0,25,0.03794039999775123,Solved,e a b c d,f g h i o,k l j m n
+3,False,False,False,False,250,235,0,0.004788500002177898,Solved,a b c d e,f g j h i,k l m n o
+3,True,False,False,False,18,3,0,0.002364500000112457,Solved,a b c d e,k l m j n,f g h i o
+3,True,True,False,False,18,3,0,0.0035057000022788998,Solved,a b c d e,k l m j n,f g h i o
+3,False,False,True,False,21,0,40,0.0021960999984003138,Solved,a b c d e,f g j h i,k l m n o
+3,True,True,True,False,18,2,30,0.003745999998500338,Solved,a b c d e,k l m j n,f g h i o
+3,True,True,False,True,16,0,30,0.025726700001541758,Solved,a b c d e,k l m j n,f g h i o

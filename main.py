@@ -17,7 +17,7 @@ def run(x,use_mrv=False, use_lcv=False, use_forward_check=False, use_ac3=False):
     for item in data[x]["guests"]:
         g = guest(**item)
         guests.append(g)
-        domains[g.name] = list(data["tables"])
+        domains[g.name] = list(data[x]["tables"])
 
     csp = cSP(guests, domains, G_checker)
 
@@ -33,7 +33,8 @@ def run(x,use_mrv=False, use_lcv=False, use_forward_check=False, use_ac3=False):
     print("MRV:", use_mrv, "LCV:", use_lcv , "Forward Check:", use_forward_check , "AC3:", use_ac3)
     print("solved:",  Data, runtime)
 
-    rows.append({
+    row = {
+        "Problem": x+1,
         "MRV": use_mrv,
         "LCV": use_lcv,
         "Forward Check": use_forward_check,
@@ -42,7 +43,18 @@ def run(x,use_mrv=False, use_lcv=False, use_forward_check=False, use_ac3=False):
         "Backtracking": Data['backtracking'],
         "Removed": Data['removed'],
         "Runtime": runtime
-    })
+    }
+    
+    
+    if result is None:
+        row["Result"] = "No valid seating"
+    else:
+        row["Result"] = "Solved"
+    
+    for table in data[x]["tables"]:
+        row[f"Table {table}"] = " ".join([g.name for g in guests if g.table == table])
+
+    rows.append(row)
 
 for x in range(len(data)):
     run(x)                                               
