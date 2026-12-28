@@ -57,7 +57,7 @@ def order_tables(csp, current, unassigned):  #lcv
         options = 0
 
         others = [g for g in unassigned if g is not current]
-        for other in other:
+        for other in others:
             options += len(legal_tables(csp, other))
 
         current.table = None                  # pasho
