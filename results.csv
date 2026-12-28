@@ -1,0 +1,7 @@
+MRV,LCV,Forward Check,AC3,Assigned,Backtracking,Removed,Runtime
+False,False,False,False,147,132,0,0.0010355000013078097
+True,False,False,False,15,0,0,0.0008631000018795021
+True,True,False,False,15,0,0,0.0013649000029545277
+False,False,True,False,61,34,50,0.0014819000025454443
+True,True,True,False,15,0,24,0.001612099997146288
+True,True,False,True,15,0,24,0.013363400001253467

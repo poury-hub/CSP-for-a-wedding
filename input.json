@@ -1,20 +1,64 @@
 {
-  "tables": [1, 2, 3],
-  "guests": [
-    {"name": "g", "family": ["g", "h", "i"], "confilict": "j"},
-    {"name": "h", "family": ["g", "h", "i"]},
-    {"name": "i", "family": ["g", "h", "i"]},
-    {"name": "j", "family": ["j", "k"], "confilict": "g"},
-    {"name": "k", "family": ["j", "k"]},
-    {"name": "l", "confilict": "m"},
-    {"name": "m", "confilict": "l"},
-    {"name": "n"},
-    {"name": "a", "family": ["a", "b", "c", "d"], "elderly": true},
-    {"name": "b", "family": ["a", "b", "c", "d"]},
-    {"name": "c", "family": ["a", "b", "c", "d"]},
-    {"name": "d", "family": ["a", "b", "c", "d"]},
-    {"name": "e", "confilict": "f", "elderly": true},
-    {"name": "f", "confilict": "e"},
-    {"name": "o"}
-  ]
+    [   
+
+        "tables": [1, 2, 3],
+        "guests": [
+            {"name": "g", "family": ["g", "h", "i"], "confilict": "j"},
+            {"name": "h", "family": ["g", "h", "i"]},
+            {"name": "i", "family": ["g", "h", "i"]},
+            {"name": "j", "family": ["j", "k"], "confilict": "g"},
+            {"name": "k", "family": ["j", "k"]},
+            {"name": "l", "confilict": "m"},
+            {"name": "m", "confilict": "l"},
+            {"name": "n"},
+            {"name": "a", "family": ["a", "b", "c", "d"], "elderly": true},
+            {"name": "b", "family": ["a", "b", "c", "d"]},
+            {"name": "c", "family": ["a", "b", "c", "d"]},
+            {"name": "d", "family": ["a", "b", "c", "d"]},
+            {"name": "e", "confilict": "f", "elderly": true},
+            {"name": "f", "confilict": "e"},
+            {"name": "o"}
+        ]
+        ,
+        
+        "tables": [1, 2, 3],
+        "guests": [
+            {"name": "f", "family": ["f", "g", "h", "i"], "confilict": "m"},
+            {"name": "g", "family": ["f", "g", "h", "i"]},
+            {"name": "h", "family": ["f", "g", "h", "i"]},
+            {"name": "i", "family": ["f", "g", "h", "i"]},
+            {"name": "k", "family": ["k", "l"]},
+            {"name": "l", "family": ["k", "l"]},
+            {"name": "e", "confilict": "j"},
+            {"name": "j", "confilict": "e"},
+            {"name": "m", "family": ["m", "n"], "confilict": "f"},
+            {"name": "n", "family": ["m", "n"]},
+            {"name": "o", "confilict": "d"},
+            {"name": "a", "family": ["a", "b", "c"], "elderly": true},
+            {"name": "b", "family": ["a", "b", "c"]},
+            {"name": "c", "family": ["a", "b", "c"]},
+            {"name": "d", "elderly": true, "confilict": "o"}
+        ]
+        ,
+        
+        "tables": [1, 2, 3],
+        "guests": [
+            {"name": "f", "family": ["f", "g"], "confilict": "k"},
+            {"name": "g", "family": ["f", "g"]},
+            {"name": "k", "family": ["k", "l", "m"], "confilict": "f"},
+            {"name": "l", "family": ["k", "l", "m"]},
+            {"name": "m", "family": ["k", "l", "m"]},
+            {"name": "j", "confilict": "o"},
+            {"name": "h", "family": ["h", "i"], "confilict": "n"},
+            {"name": "i", "family": ["h", "i"]},
+            {"name": "n", "confilict": "h"},
+            {"name": "o", "confilict": "j"},
+            {"name": "a", "family": ["a", "b", "c", "d", "e"], "elderly": true},
+            {"name": "b", "family": ["a", "b", "c", "d", "e"], "elderly": true},
+            {"name": "c", "family": ["a", "b", "c", "d", "e"]},
+            {"name": "d", "family": ["a", "b", "c", "d", "e"]},
+            {"name": "e", "family": ["a", "b", "c", "d", "e"]}
+        ]
+        
+    ]
 }
