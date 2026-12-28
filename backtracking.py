@@ -41,7 +41,7 @@ def backt(csp, locations=None, active_lcv=False, active_mrv=False, prediction_fu
 
         problem = False
         if prediction_func is not None:
-            problem, removed = prediction_func(csp, first, unassigned)
+            problem, removed = prediction_func(cSP, first, unassigned)
             Data['removed'] += removed
 
         if not problem:                         #problem = False
